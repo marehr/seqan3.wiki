@@ -73,6 +73,12 @@ I fixed mostly
 * narrowing conversions warnings (`int -> char`)
 * uninitialized warnings
 
+### IMPORTANT
+
+If you encounter problems with our test cases `ISO C++11 requires at least one argument for the "..." in a variadic macro [-Werror]`.
+
+Please checkout `52f8183e7f3620cf03f321a2624eb0d4f7649f4c` in `<build-folder>/vendor/googletest/`.
+
 ## New `detail::API` `for_each` on parameter packs / type lists / types
 
 https://github.com/seqan/seqan3/blob/c7aa6a711c0b0d6a8bc8eff4a62034403eeb512c/test/snippet/core/algorithm/for_each_value.cpp#L1-L28

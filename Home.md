@@ -100,13 +100,13 @@ https://github.com/seqan/seqan3/blob/c7aa6a711c0b0d6a8bc8eff4a62034403eeb512c/te
   problem:
   ```c++
   using uint16x8_t = simd_type_t<uint16_t, 8>;
-  /*constexpr*/ uint16x8_t a = 5; // this does not work for every compiler
+  /*constexpr*/ uint16x8_t a = 5; // this does NOT work for every compiler
   ```
 
   current solution:
   ```c++
   using uint16x8_t = simd_type_t<uint16_t, 8>;
-  /*constexpr*/ uint16x8_t a = fill<uint16x8_t>(5); // this does NOT work for every compiler
+  /*constexpr*/ uint16x8_t a = fill<uint16x8_t>(5); // this does work for every compiler
   ```
 
   cool solution:

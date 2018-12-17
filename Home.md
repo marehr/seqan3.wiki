@@ -17,6 +17,7 @@
 ### modularizing alphabet test cases
 
 each concept *models* something
+
 => all types which model the concept should only include a concept ("meta") tests.
 
 How we did this before:
@@ -52,6 +53,7 @@ Pros:
 
 Cons:
 * the definition of those concept tests is a bit harder
+
   https://github.com/seqan/seqan3/blob/c7aa6a711c0b0d6a8bc8eff4a62034403eeb512c/test/unit/alphabet/alphabet_test_template.hpp#L292-L294
 
 ### introduce code coverage test and nice overview
@@ -67,6 +69,9 @@ We have strong warning levels again.
 I fixed mostly
 * `unsigned != signed` comparison warnings.
 * `stmt1 && stmt2 || stmt3 || stmt4 && stmt5` bracket warnings (chris loves them).
+* unused parameters warnings
+* narrowing conversions warnings (`int -> char`)
+* uninitialized warnings
 
 ## New `detail::API` `for_each` on parameter packs / type lists / types
 

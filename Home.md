@@ -138,16 +138,15 @@ https://github.com/seqan/seqan3/blob/c7aa6a711c0b0d6a8bc8eff4a62034403eeb512c/te
 
   I could narrow this down to:
   ```c++
-  #include <seqan3/core/simd/concept.hpp>
-  class b;
-  a(b *);
-  void a(...);
-  struct c {
-    template <seqan3::simd_concept f> operator f();
-  };
+  #include <seqan3/core/simd/simd_literal.hpp>
+  class a;
+  char b(...);
+  void b(a *);
+  template <int> class c;
+  using namespace seqan3;
   void d() {
-    c e;
-    a(e);
+    detail::simd_literal<4> e;
+    c<sizeof(b(e))>;
   }
   ```
 
